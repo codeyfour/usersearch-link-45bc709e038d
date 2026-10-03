@@ -81,5 +81,7 @@ Desktop OS for extreme segmentation
 https://www.qubes-os.org 
 
 
+## Note Taking 
+https://obsidian.md 
 
 
